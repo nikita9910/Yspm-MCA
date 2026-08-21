@@ -1,3 +1,3 @@
 # Yspm-MCA
-"THIS IS MY GIT REPOSITORY" <br>
+"Python Notes With Demo Examples." <br>
 AUTHOR- NIKITA
