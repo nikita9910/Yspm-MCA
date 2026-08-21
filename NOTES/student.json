@@ -1,0 +1,9 @@
+{
+    "name": "Alice",
+    "age": 22,
+    "courses": [
+        "python",
+        "statistics",
+        "ML"
+    ]
+}
